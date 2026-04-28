@@ -5,7 +5,7 @@ Estoy construyendo proyectos enfocados en problemas reales, combinando análisis
 
 ## Sobre mí
 
-- En transición hacia roles de análisis de datos y ciencia de datos.
+- En transición profesional hacia roles de análisis de datos y ciencia de datos, aportando experiencia técnica previa en entornos reales.
 - Interesado en puestos de **Data Analyst** y **Junior Data Scientist**.
 - Enfocado en **Python, SQL, machine learning, visualización de datos y computer vision**.
 - Ubicado en **Málaga, Andalucía, España**.
